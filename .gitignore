@@ -1,0 +1,13 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+backend/.env
+frontend/.env
+backend/app.db
+*.log
+.vscode/
